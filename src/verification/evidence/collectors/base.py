@@ -1,0 +1,6 @@
+from __future__ import annotations
+from typing import Protocol, Dict, Any
+
+class EvidenceCollector(Protocol):
+    def name(self) -> str: ...
+    def collect(self, params: Dict[str, Any]) -> Dict[str, Any]: ...

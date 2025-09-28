@@ -1,0 +1,63 @@
+# ---- Python basics ----
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+pip-wheel-metadata/
+
+# Virtual envs / tools
+.venv/
+.env
+.env.*
+.envrc
+.python-version
+.tox/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.cache/
+
+# Coverage / test artifacts
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+.junit.xml
+
+# Logs
+*.log
+logs/
+*.tmp
+tmp/
+*.swp
+*.swo
+
+# Editors / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.code-workspace
+.ipynb_checkpoints/
+
+# Gradio / UI
+gradio_cached_examples/
+gradio_static/
+
+# RAG / Vector stores (e.g., Chroma default folders)
+chroma/
+index/
+vectorstore/
+.db/
+
+# Reports / Evidence (generated)
+artifacts/
+audit_packages/
+
+# Project-specific (in case setuptools created it)
+autonomous_standards_compiler.egg-info/

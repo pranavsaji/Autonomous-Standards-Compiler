@@ -1,0 +1,43 @@
+[project]
+name = "autonomous-standards-compiler"
+version = "0.1.0"
+description = "Compile standards (SOC2/ISO/etc.) to machine-checkable controls + CI checks + audit artifacts."
+authors = [{name="Your Name", email="you@example.com"}]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "pydantic>=2.7",
+  "python-dotenv>=1.0",
+  "langchain>=0.3.0",
+  "langgraph>=0.2.33",
+  "openai>=1.40.0",
+  "langchain-openai>=0.1.0",
+  "tiktoken>=0.7.0",
+  "networkx>=3.3",
+  "gradio>=4.44.0",
+  "jsonschema>=4.23.0",
+  "pyyaml>=6.0.2",
+  "rich>=13.7.1",
+  "jinja2>=3.1.4",
+  "pypdf>=4.2.0",
+  "langchain-community>=0.3.0",
+  "langchain-text-splitters>=0.3.0",
+  "chromadb>=0.5.4"
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-cov", "ruff", "mypy", "types-PyYAML", "wheel", "setuptools>=68"]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.pytest.ini_options]
+addopts = "-q"

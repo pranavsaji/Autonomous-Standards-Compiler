@@ -1,0 +1,6 @@
+from __future__ import annotations
+from typing import Protocol
+
+class StandardParser(Protocol):
+    def name(self) -> str: ...
+    def normalize(self, raw_text: str) -> str: ...
